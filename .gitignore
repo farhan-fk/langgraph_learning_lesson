@@ -138,3 +138,9 @@ cython_debug/
 *TOKEN*
 *password*
 *PASSWORD*
+
+# Exclude MCP folder (separate repository)
+MCP/
+
+# Exclude Anthropic lesson code (not part of LangGraph focus)
+Anthropic_Lesson_code/
